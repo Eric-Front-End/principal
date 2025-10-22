@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)http://127.0.0.1:5500/paginas/Imagen.html#! -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logo Eric Morales - Descargar</title>
+    <style>
+        body {
+            background-color: #212529;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .container {
+            background-color: #2c3034;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 90%;
+        }
+        
+        .logo-preview {
+            margin: 25px 0;
+            padding: 20px;
+            background-color: #212529;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        
+        .instructions {
+            margin: 20px 0;
+            line-height: 1.6;
+            color: #adb5bd;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #6f42c1, #20c997);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(111, 66, 193, 0.4);
+        }
+        
+        h1 {
+            color: #20c997;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Logo Eric Morales</h1>
+        <p class="instructions">Tu logo está listo. Haz clic derecho sobre la imagen y selecciona "Guardar imagen como..." para descargarla.</p>
+        
+        <div class="logo-preview">
+            <svg width="350" height="300" viewBox="0 0 350 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Fondo -->
+                <rect width="350" height="300" fill="#212529"></rect>
+                
+                <!-- Puntos de fondo -->
+                <circle cx="50" cy="40" r="2" fill="#6f42c1" opacity="0.6"></circle>
+                <circle cx="300" cy="60" r="3" fill="#6f42c1" opacity="0.5"></circle>
+                <circle cx="280" cy="250" r="2.5" fill="#6f42c1" opacity="0.4"></circle>
+                <circle cx="30" cy="150" r="2" fill="#20c997" opacity="0.5"></circle>
+                <circle cx="150" cy="280" r="3" fill="#20c997" opacity="0.4"></circle>
+                <circle cx="200" cy="30" r="2.5" fill="#20c997" opacity="0.6"></circle>
+                <circle cx="320" cy="180" r="2" fill="#6f42c1" opacity="0.5"></circle>
+                <circle cx="80" cy="230" r="3" fill="#20c997" opacity="0.5"></circle>
+                
+                <!-- Símbolo del logo -->
+                <!-- Corchete izquierdo -->
+                <path d="M115,80 L135,80 L135,220 L115,220" stroke="#20c997" stroke-width="10" fill="none" stroke-linejoin="round"></path>
+                
+                <!-- Corchete derecho -->
+                <path d="M235,80 L215,80 L215,220 L235,220" stroke="#20c997" stroke-width="10" fill="none" stroke-linejoin="round"></path>
+                
+                <!-- Líneas conectivas -->
+                <line x1="85" y1="150" x2="115" y2="150" stroke="#20c997" stroke-width="8"></line>
+                <line x1="235" y1="150" x2="265" y2="150" stroke="#20c997" stroke-width="8"></line>
+                
+                <!-- Elemento central -->
+                <circle cx="175" cy="150" r="40" fill="url(#gradient)"></circle>
+                <text x="175" y="160" text-anchor="middle" fill="white" font-size="24" font-weight="bold">E</text>
+                
+                <!-- Gradiente para el círculo central -->
+                <defs>
+                    <lineargradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6f42c1"></stop>
+                        <stop offset="100%" stop-color="#20c997"></stop>
+                    </lineargradient>
+                </defs>
+                
+                <!-- Nombre -->
+                <text x="175" y="260" text-anchor="middle" fill="white" font-size="32" font-weight="bold">ERIC MORALES</text>
+            </svg>
+        </div>
+        
+        <p class="instructions">Si necesitas el logo en otros formatos o personalizaciones adicionales, no dudes en contactarme.</p>
+        
+        <div>
+            <button class="btn" onclick="location.href=&#39;#!&#39;">Copiar SVG Code</button>
+            <button class="btn" onclick="window.print()">Imprimir Logo</button>
+        </div>
+    </div>
+
+    <script>
+        // Función para copiar el código SVG (simplificada)
+        document.querySelector('.btn').addEventListener('click', function() {
+            const svgCode = document.querySelector('svg').outerHTML;
+            navigator.clipboard.writeText(svgCode)
+                .then(() => {
+                    alert('Código SVG copiado al portapapeles');
+                })
+                .catch(err => {
+                    console.error('Error al copiar: ', err);
+                });
+        });
+    </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
